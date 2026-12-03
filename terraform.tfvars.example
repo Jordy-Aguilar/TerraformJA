@@ -1,0 +1,6 @@
+subscription_id = "00000000-0000-0000-0000-000000000000"
+
+# Opcional. Por defecto: eastus y Standard_B1s.
+# En Azure for Students usar una region permitida y un tamano disponible:
+# azure_region = "northcentralus"
+# tamano_vm    = "Standard_B2ats_v2"

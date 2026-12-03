@@ -1,0 +1,16 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+tfplan
+crash.log
+# El .terraform.lock.hcl SI se versiona (fija la version exacta del provider)
+
+# Secretos
+*.pem
+id_rsa
+*.tfvars
+!terraform.tfvars.example
+
+# Material de apoyo local
+capturas/*.txt
